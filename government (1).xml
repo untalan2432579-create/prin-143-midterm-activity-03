@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<government xmlns="https://www.example.com"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="https://www.example.com https://www.example.com/government.xsd">
+
+    <candidate>Jinggoy Estrada</candidate>
+    <education>Holy Spirit Academy of Malolos</education>
+    <formerly>Senator</formerly>
+    <fundraised currency="USD" unit="million">8.3</fundraised>
+    <notableEndorsement>Iglesia ni Cristo</notableEndorsement>
+
+</government>

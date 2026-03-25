@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<record xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="recm1.xsd" >
+	<gender>Male</gender>
+	<id>0136</id>
+	<name>Mike Ermanthraut</name>
+	<university>Harvard</university>
+	<yearlvl>Male</yearlvl>
+</recM>

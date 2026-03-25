@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<banking  xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com banking.xsd">
+
+	<amount>$50,000,000</amount>
+	<address>12:32</address>
+	<bbranch>Bankcorrupt</bbranch>
+	<date>2026-03-05</date>
+	<name>Jobert Lopez</name>
+	
+</banking>
